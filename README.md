@@ -40,7 +40,7 @@
 
 | Followers | Repositories | Stars | Contributions | Active Days | Longest Streak |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **8** | **18** | **2** | **362** | **50** | **24d** |
+| **8** | **19** | **2** | **379** | **52** | **26d** |
 
 </div>
 <!-- STATS:END -->
@@ -111,7 +111,7 @@
 <!-- PROJECTS:START -->
 | [KAGE](https://github.com/drexjgobgt/KAGE) | [NusaPulse](https://github.com/drexjgobgt/NusaPulse) | [shortsgenerator](https://github.com/drexjgobgt/shortsgenerator) | [mini_crm](https://github.com/drexjgobgt/mini_crm) |
 | :--- | :--- | :--- | :--- |
-| Lightweight instant replay & direct MP4 capture studio for Windows.<br><br>`Rust` · ★ 1 · 1mo ago | Indonesian food prices, weather, and anomaly analytics console.<br><br>`Python` · ★ 0 · 1mo ago | Automated local Python pipeline for generating YouTube Shorts.<br><br>`Python` · ★ 1 · 2mo ago | Web-based daily CRM built for Indonesian UMKM businesses.<br><br>`JavaScript` · ★ 0 · 17d ago |
+| Lightweight instant replay & direct MP4 capture studio for Windows.<br><br>`Rust` · ★ 1 · 1mo ago | Indonesian food prices, weather, and anomaly analytics console.<br><br>`Python` · ★ 0 · 1mo ago | Automated local Python pipeline for generating YouTube Shorts.<br><br>`Python` · ★ 1 · 2mo ago | Web-based daily CRM built for Indonesian UMKM businesses.<br><br>`JavaScript` · ★ 0 · 18d ago |
 <!-- PROJECTS:END -->
 
 <div align="center">
